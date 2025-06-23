@@ -1,0 +1,19 @@
+{
+  "name": "notetool",
+  "version": "1.0.0",
+  "description": "Note via CLI",
+  "main": "cli.js",
+  "type": "module",
+  "bin": {
+    "n": "./cli.js"
+  },
+  "author": "Priyanshu",
+  "license": "ISC",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "inquirer": "^12.6.3"
+  }
+}
